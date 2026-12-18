@@ -7,17 +7,17 @@
   <a href="https://github.com/chaniru-weerasuriya"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a>
 </p>
 
-## About me
+## About Me
 
 I'm a Software Engineering undergraduate at NSBM Green University, Sri Lanka, with an interest in cloud computing, DevOps and developing reliable software. My university and collaborative projects have given me practical experience in web and mobile development, testing, technical documentation and Git-based teamwork.
 
 I'm focused on strengthening my engineering fundamentals and building practical solutions that solve real-world problems.
 
-## Technical toolkit
+## Technical Toolkit
 
 Technologies I have personally used in academic work, collaborative projects or hands-on development.
 
-**Programming languages and SQL**
+**Programming Languages and SQL**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-B07219?style=flat-square&logo=openjdk&logoColor=white)
@@ -27,7 +27,7 @@ Technologies I have personally used in academic work, collaborative projects or 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square)
 
-**Frameworks and runtimes**
+**Frameworks and Runtimes**
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
@@ -35,12 +35,12 @@ Technologies I have personally used in academic work, collaborative projects or 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
 
-**Databases and backend platforms**
+**Databases and Backend Platforms**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 
-**DevOps, version control and deployment**
+**DevOps, Version Control and Deployment**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -49,31 +49,31 @@ Technologies I have personally used in academic work, collaborative projects or 
 ![Docker Compose](https://img.shields.io/badge/Docker_Compose-1D63ED?style=flat-square&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-**Development and API tools**
+**Development and API Tools**
 
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Antigravity](https://img.shields.io/badge/Antigravity-344054?style=flat-square)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
 
-## Selected projects
+## Selected Projects
 
-| Project | Overview and my involvement |
+| Project | Overview and My Involvement |
 | --- | --- |
 | [Servora](https://github.com/Dhanika24/servora) | Collaborative Flutter and Firebase service marketplace. Contributed to customer request validation, dashboard and job history improvements, review workflows and regression testing. |
 | [UniMateLK](https://github.com/kavisara-samarakoon/unimatelk) | Collaborative university student platform. Contributed to frontend improvements, backend API documentation and manual QA documentation. |
 | [SparkX](https://github.com/chaniru-weerasuriya/SparkX) | Hackathon banking application with a TypeScript-based web interface and Docker development environment. |
 
-## Selected engineering contributions
+## Selected Engineering Contributions
 
-| Merged pull request | Area |
+| Merged Pull Request | Area |
 | --- | --- |
-| [Customer request validation regression coverage](https://github.com/Dhanika24/servora/pull/7) | Automated testing |
-| [Customer request creation validation and submission guidance](https://github.com/Dhanika24/servora/pull/18) | Application development |
-| [Gradle wrapper modernization and distribution integrity](https://github.com/Dhanika24/servora/pull/23) | Build maintenance |
-| [Backend API endpoint inventory](https://github.com/kavisara-samarakoon/unimatelk/pull/73) | Technical documentation |
-| [Manual QA smoke-test checklist](https://github.com/kavisara-samarakoon/unimatelk/pull/74) | Software quality assurance |
+| [Customer request validation regression coverage](https://github.com/Dhanika24/servora/pull/7) | Automated Testing |
+| [Customer request creation validation and submission guidance](https://github.com/Dhanika24/servora/pull/18) | Application Development |
+| [Gradle wrapper modernization and distribution integrity](https://github.com/Dhanika24/servora/pull/23) | Build Maintenance |
+| [Backend API endpoint inventory](https://github.com/kavisara-samarakoon/unimatelk/pull/73) | Technical Documentation |
+| [Manual QA smoke-test checklist](https://github.com/kavisara-samarakoon/unimatelk/pull/74) | Software Quality Assurance |
 
-## Current focus
+## Current Focus
 
 - Cloud computing and infrastructure fundamentals
 - Continuous integration and delivery (CI/CD)
@@ -81,7 +81,7 @@ Technologies I have personally used in academic work, collaborative projects or 
 - Software architecture and quality
 - Building independently developed, real-world software projects
 
-## Connect with me
+## Connect with Me
 
 [LinkedIn](https://www.linkedin.com/in/chaniru-weerasuriya/) · [GitHub](https://github.com/chaniru-weerasuriya)
 
